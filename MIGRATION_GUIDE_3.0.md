@@ -147,7 +147,7 @@ The most common generated-model changes are:
 The AWS SDK for Swift models use Swift initializers and value semantics. Create a mutable value with
 `var` when you need to set fields after initialization.
 
-## 7. Update custom `ChatSessionProtocol` conformances
+## 7. Update custom `ChatSessionProtocol` conformances (3.0.1 and later)
 
 `ChatSessionProtocol` adds a requirement for Authenticate Customer flow block events:
 
