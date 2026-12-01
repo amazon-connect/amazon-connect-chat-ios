@@ -69,6 +69,6 @@ struct CommonUtils {
     }
 
     static func getLibraryVersion() -> String {
-        return "3.0.0"
+        return "3.0.1"
     }
 }
